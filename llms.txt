@@ -15,8 +15,8 @@
 - Remodeler
 
 ## Guides
-- [Bathroom Renovation Near Me in Surrey](https://local-business-guides.github.io/kiev-home-renovations-surrey/bathroom-renovation-near-me-surrey/): If you're asking "bathroom renovation near me in surrey," start by comparing providers who can explain the full scope, check the room before quoting, and put
 - [Bathroom renovations Surrey homeowners can plan with care](https://local-business-guides.github.io/kiev-home-renovations-surrey/bathroom-renovations-surrey/): Bathroom renovations Surrey homeowners can plan with clear scope and practical guidance in Surrey, BC.
+- [Bathroom Renovation Near Me in Surrey](https://local-business-guides.github.io/kiev-home-renovations-surrey/bathroom-renovation-near-me-surrey/): If you're asking "bathroom renovation near me in surrey," start by comparing providers who can explain the full scope, check the room before quoting, and put
 - [Bathroom Remodeling in Surrey](https://local-business-guides.github.io/kiev-home-renovations-surrey/bathroom-remodeling-surrey/): For bathroom remodeling in Surrey, begin with a clear list of what needs to change, then ask contractors to define the work in writing before you choose
 - [Bathroom Renovation Contractors in Surrey](https://local-business-guides.github.io/kiev-home-renovations-surrey/bathroom-renovation-contractors-surrey/): If you're looking for bathroom renovation contractors in Surrey, compare providers by how clearly they define the work, check existing conditions, and explain
 - [Bathroom Remodel Near Me in Surrey](https://local-business-guides.github.io/kiev-home-renovations-surrey/bathroom-remodel-near-me-surrey/): If you are searching for "bathroom remodel near me in surrey," compare contractors by the work they’ll take responsibility for and how clearly they explain th
@@ -58,4 +58,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/kiev-home-renovations-surrey/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/kiev-home-renovations-surrey/news/rss.xml)
-- [Main resource site](https://kiev-home-renovations-surrey.localwebsites.chatgpt.site/affordable-bathroom-renovations-surrey/affordable-bathroom-renovations-surrey)
+- [Main resource site](https://kiev-home-renovations-surrey.localwebsites.chatgpt.site)
